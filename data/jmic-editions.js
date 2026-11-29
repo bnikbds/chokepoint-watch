@@ -1,5 +1,5 @@
 globalThis.CWJMICFeed = {
-  "attempted_at": "2026-11-28T22:51:58+00:00",
+  "attempted_at": "2026-11-29T14:26:38+00:00",
   "status": "review",
   "editions": [
     {
