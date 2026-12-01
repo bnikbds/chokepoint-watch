@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-11-30T17:09:52.590374+00:00",
+  "attempted_at": "2026-12-01T07:48:16.632247+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -2958,11 +2958,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 9.7,
+        "peak_knots": 9.2,
         "score": 0,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -2980,20 +2980,6 @@
       "longitude": -79.75,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-09-30",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 30,
-            "n_container": 7
-          },
-          {
-            "date": "2025-10-01",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 32,
-            "n_container": 4
-          },
           {
             "date": "2025-10-02",
             "portid": "chokepoint2",
@@ -5922,26 +5908,23 @@
         "baseline_days": 337,
         "score": 14,
         "stale": false,
-        "days": 419,
+        "days": 417,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-11-29T23:12:53.801463+00:00",
-        "portid": "chokepoint2",
-        "retained": true
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
+        "portid": "chokepoint2"
       },
       "weather": {
-        "peak_knots": 8.9,
+        "peak_knots": 7.2,
         "score": 0,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}"
-      ],
+      "errors": [],
       "operational_score": 14,
       "coverage": 2
     },
@@ -8900,11 +8883,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 24.0,
-        "score": 26,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "peak_knots": 27.2,
+        "score": 35,
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8913,7 +8896,7 @@
       "errors": [
         "Trafic : {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}"
       ],
-      "operational_score": 26,
+      "operational_score": 35,
       "coverage": 2
     },
     "aden": {
@@ -8922,11 +8905,11 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 17.8,
-        "score": 8,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "peak_knots": 19.5,
+        "score": 13,
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11893,11 +11876,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 5.2,
+        "peak_knots": 7.3,
         "score": 0,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11915,11 +11898,11 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 9.4,
+        "peak_knots": 8.0,
         "score": 0,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11937,11 +11920,11 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 14.4,
+        "peak_knots": 11.4,
         "score": 0,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -14908,11 +14891,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 18.8,
-        "score": 11,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "peak_knots": 20.0,
+        "score": 14,
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -14921,7 +14904,7 @@
       "errors": [
         "Trafic : {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}"
       ],
-      "operational_score": 11,
+      "operational_score": 14,
       "coverage": 2
     },
     "dover": {
@@ -17881,16 +17864,16 @@
       "weather": {
         "peak_knots": 27.8,
         "score": 37,
-        "start": "2026-11-30T17:00:00+00:00",
-        "end": "2026-12-01T17:00:00+00:00",
-        "fetched_at": "2026-11-30T17:09:52.590374+00:00",
+        "start": "2026-12-01T07:00:00+00:00",
+        "end": "2026-12-02T07:00:00+00:00",
+        "fetched_at": "2026-12-01T07:48:16.632247+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : The read operation timed out"
+        "Trafic : {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']}"
       ],
       "operational_score": 37,
       "coverage": 2
