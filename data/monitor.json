@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-02T14:30:34.711617+00:00",
+  "attempted_at": "2026-12-03T18:55:10.697575+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -9,13 +9,6 @@
       "longitude": 32.35,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint1",
-            "portname": "Suez Canal",
-            "n_total": 46,
-            "n_container": 11
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint1",
@@ -2979,19 +2972,25 @@
         "baseline_days": 337,
         "score": 0,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint1"
       },
-      "weather": null,
+      "weather": {
+        "peak_knots": 9.0,
+        "score": 0,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
+        "source": "https://api.open-meteo.com/v1/forecast",
+        "kind": "Prévision modélisée au point représentatif"
+      },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Météo : <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ],
-      "operational_score": null,
-      "coverage": 1
+      "errors": [],
+      "operational_score": 0,
+      "coverage": 2
     },
     "panama": {
       "name": "Canal de Panama",
@@ -2999,13 +2998,6 @@
       "longitude": -79.75,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 34,
-            "n_container": 9
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint2",
@@ -5969,19 +5961,25 @@
         "baseline_days": 337,
         "score": 11,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint2"
       },
-      "weather": null,
+      "weather": {
+        "peak_knots": 7.1,
+        "score": 0,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
+        "source": "https://api.open-meteo.com/v1/forecast",
+        "kind": "Prévision modélisée au point représentatif"
+      },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Météo : <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ],
-      "operational_score": null,
-      "coverage": 1
+      "errors": [],
+      "operational_score": 11,
+      "coverage": 2
     },
     "bab": {
       "name": "Bab el-Mandeb",
@@ -5989,13 +5987,6 @@
       "longitude": 43.35,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint4",
-            "portname": "Bab el-Mandeb Strait",
-            "n_total": 33,
-            "n_container": 7
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint4",
@@ -8959,17 +8950,17 @@
         "baseline_days": 337,
         "score": 21,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint4"
       },
       "weather": {
-        "peak_knots": 21.4,
-        "score": 18,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "peak_knots": 17.1,
+        "score": 6,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8985,11 +8976,11 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 16.8,
-        "score": 5,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "peak_knots": 14.7,
+        "score": 0,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -9007,13 +8998,6 @@
       "longitude": 100,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint5",
-            "portname": "Malacca Strait",
-            "n_total": 229,
-            "n_container": 51
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint5",
@@ -11977,17 +11961,17 @@
         "baseline_days": 337,
         "score": 1,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint5"
       },
       "weather": {
-        "peak_knots": 7.8,
+        "peak_knots": 6.4,
         "score": 0,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -12003,11 +11987,11 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 10.1,
+        "peak_knots": 8.6,
         "score": 0,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -12025,11 +12009,11 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 17.3,
-        "score": 7,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "peak_knots": 10.5,
+        "score": 0,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -12047,13 +12031,6 @@
       "longitude": -5.7,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint8",
-            "portname": "Gibraltar Strait",
-            "n_total": 142,
-            "n_container": 29
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint8",
@@ -15017,17 +14994,17 @@
         "baseline_days": 337,
         "score": 2,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint8"
       },
       "weather": {
-        "peak_knots": 20.3,
+        "peak_knots": 20.2,
         "score": 15,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -15043,13 +15020,6 @@
       "longitude": 1.6,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-03",
-            "portid": "chokepoint9",
-            "portname": "Dover Strait",
-            "n_total": 183,
-            "n_container": 31
-          },
           {
             "date": "2025-10-04",
             "portid": "chokepoint9",
@@ -18013,24 +17983,24 @@
         "baseline_days": 337,
         "score": 0,
         "stale": false,
-        "days": 423,
+        "days": 422,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "portid": "chokepoint9"
       },
       "weather": {
-        "peak_knots": 19.4,
-        "score": 13,
-        "start": "2026-12-02T14:00:00+00:00",
-        "end": "2026-12-03T14:00:00+00:00",
-        "fetched_at": "2026-12-02T14:30:34.711617+00:00",
+        "peak_knots": 9.9,
+        "score": 0,
+        "start": "2026-12-03T18:00:00+00:00",
+        "end": "2026-12-04T18:00:00+00:00",
+        "fetched_at": "2026-12-03T18:55:10.697575+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [],
-      "operational_score": 13,
+      "operational_score": 0,
       "coverage": 2
     }
   },
