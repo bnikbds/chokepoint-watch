@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-13T20:05:45.539944+00:00",
+  "attempted_at": "2026-12-14T22:58:32.927139+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -2954,20 +2954,23 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint1"
+        "portid": "chokepoint1",
+        "retained": true
       },
       "weather": {
-        "peak_knots": 6.7,
+        "peak_knots": 7.3,
         "score": 0,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
       "operational_score": 0,
       "coverage": 2
     },
@@ -5922,20 +5925,23 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint2"
+        "portid": "chokepoint2",
+        "retained": true
       },
       "weather": {
-        "peak_knots": 6.8,
+        "peak_knots": 9.6,
         "score": 0,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
       "operational_score": 11,
       "coverage": 2
     },
@@ -8890,20 +8896,23 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint4"
+        "portid": "chokepoint4",
+        "retained": true
       },
       "weather": {
-        "peak_knots": 19.8,
-        "score": 14,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "peak_knots": 17.3,
+        "score": 7,
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
       "operational_score": 16,
       "coverage": 2
     },
@@ -8913,18 +8922,18 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 12.3,
+        "peak_knots": 11.2,
         "score": 0,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
+        "Trafic : Catalogue PortWatch inaccessible"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11880,20 +11889,23 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint5"
+        "portid": "chokepoint5",
+        "retained": true
       },
       "weather": {
         "peak_knots": 9.0,
         "score": 0,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
       "operational_score": 2,
       "coverage": 2
     },
@@ -11903,18 +11915,18 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 9.1,
+        "peak_knots": 11.4,
         "score": 0,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
+        "Trafic : Catalogue PortWatch inaccessible"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11925,18 +11937,18 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 25.9,
-        "score": 31,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "peak_knots": 19.2,
+        "score": 12,
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
+        "Trafic : Catalogue PortWatch inaccessible"
       ],
       "operational_score": null,
       "coverage": 1
@@ -14892,21 +14904,24 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint8"
+        "portid": "chokepoint8",
+        "retained": true
       },
       "weather": {
-        "peak_knots": 18.1,
-        "score": 9,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "peak_knots": 15.4,
+        "score": 1,
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
-      "operational_score": 9,
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
+      "operational_score": 2,
       "coverage": 2
     },
     "dover": {
@@ -17860,23 +17875,28 @@
         "days": 419,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
         "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint9"
+        "portid": "chokepoint9",
+        "retained": true
       },
       "weather": {
-        "peak_knots": 20.2,
-        "score": 15,
-        "start": "2026-12-13T20:00:00+00:00",
-        "end": "2026-12-14T20:00:00+00:00",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
+        "peak_knots": 21.8,
+        "score": 19,
+        "start": "2026-12-14T22:00:00+00:00",
+        "end": "2026-12-15T22:00:00+00:00",
+        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [],
-      "operational_score": 15,
+      "errors": [
+        "Trafic : Catalogue PortWatch inaccessible"
+      ],
+      "operational_score": 19,
       "coverage": 2
     }
   },
-  "errors": []
+  "errors": [
+    "PortWatch catalogue: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8961 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+  ]
 }
