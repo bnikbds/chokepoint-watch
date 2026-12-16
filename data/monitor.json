@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-14T22:58:32.927139+00:00",
+  "attempted_at": "2026-12-16T01:23:20.880621+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -9,27 +9,6 @@
       "longitude": 32.35,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint1",
-            "portname": "Suez Canal",
-            "n_total": 43,
-            "n_container": 6
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint1",
-            "portname": "Suez Canal",
-            "n_total": 31,
-            "n_container": 8
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint1",
-            "portname": "Suez Canal",
-            "n_total": 51,
-            "n_container": 11
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint1",
@@ -2941,36 +2920,82 @@
             "portname": "Suez Canal",
             "n_total": 49,
             "n_container": 15
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 40,
+            "n_container": 15
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 39,
+            "n_container": 13
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 51,
+            "n_container": 17
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 36,
+            "n_container": 16
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 41,
+            "n_container": 16
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 54,
+            "n_container": 10
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint1",
+            "portname": "Suez Canal",
+            "n_total": 37,
+            "n_container": 15
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 45.357142857142854,
-        "container28": 14.75,
-        "change28": 4.9,
+        "latest": "2026-12-13",
+        "mean28": 44.464285714285715,
+        "container28": 14.928571428571429,
+        "change28": 1.7,
         "baseline": 41,
         "baseline_days": 337,
         "score": 0,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint1",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint1"
       },
       "weather": {
-        "peak_knots": 7.3,
+        "peak_knots": 4.3,
         "score": 0,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
+      "errors": [],
       "operational_score": 0,
       "coverage": 2
     },
@@ -2980,27 +3005,6 @@
       "longitude": -79.75,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 29,
-            "n_container": 4
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 34,
-            "n_container": 8
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint2",
-            "portname": "Panama Canal",
-            "n_total": 30,
-            "n_container": 9
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint2",
@@ -5912,36 +5916,82 @@
             "portname": "Panama Canal",
             "n_total": 25,
             "n_container": 8
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 29,
+            "n_container": 8
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 29,
+            "n_container": 7
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 25,
+            "n_container": 8
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 29,
+            "n_container": 10
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 29,
+            "n_container": 6
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 30,
+            "n_container": 9
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint2",
+            "portname": "Panama Canal",
+            "n_total": 27,
+            "n_container": 8
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 27.678571428571427,
+        "latest": "2026-12-13",
+        "mean28": 27.714285714285715,
         "container28": 7.75,
-        "change28": -0.3,
+        "change28": -0.5,
         "baseline": 31,
         "baseline_days": 337,
         "score": 11,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint2",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint2"
       },
       "weather": {
-        "peak_knots": 9.6,
+        "peak_knots": 10.3,
         "score": 0,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
+      "errors": [],
       "operational_score": 11,
       "coverage": 2
     },
@@ -5951,27 +6001,6 @@
       "longitude": 43.35,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint4",
-            "portname": "Bab el-Mandeb Strait",
-            "n_total": 42,
-            "n_container": 8
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint4",
-            "portname": "Bab el-Mandeb Strait",
-            "n_total": 29,
-            "n_container": 4
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint4",
-            "portname": "Bab el-Mandeb Strait",
-            "n_total": 32,
-            "n_container": 1
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint4",
@@ -8883,37 +8912,83 @@
             "portname": "Bab el-Mandeb Strait",
             "n_total": 26,
             "n_container": 5
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 29,
+            "n_container": 7
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 25,
+            "n_container": 4
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 28,
+            "n_container": 7
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 25,
+            "n_container": 6
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 19,
+            "n_container": 5
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 34,
+            "n_container": 6
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint4",
+            "portname": "Bab el-Mandeb Strait",
+            "n_total": 24,
+            "n_container": 5
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 27,
-        "container28": 5.464285714285714,
-        "change28": -0.8,
+        "latest": "2026-12-13",
+        "mean28": 27.178571428571427,
+        "container28": 5.785714285714286,
+        "change28": 0.7,
         "baseline": 32,
         "baseline_days": 337,
-        "score": 16,
+        "score": 15,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint4",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint4"
       },
       "weather": {
-        "peak_knots": 17.3,
-        "score": 7,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "peak_knots": 21.5,
+        "score": 19,
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
-      "operational_score": 16,
+      "errors": [],
+      "operational_score": 19,
       "coverage": 2
     },
     "aden": {
@@ -8922,18 +8997,18 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 11.2,
+        "peak_knots": 11.6,
         "score": 0,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -8944,27 +9019,6 @@
       "longitude": 100,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint5",
-            "portname": "Malacca Strait",
-            "n_total": 257,
-            "n_container": 72
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint5",
-            "portname": "Malacca Strait",
-            "n_total": 249,
-            "n_container": 56
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint5",
-            "portname": "Malacca Strait",
-            "n_total": 272,
-            "n_container": 86
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint5",
@@ -11876,36 +11930,82 @@
             "portname": "Malacca Strait",
             "n_total": 235,
             "n_container": 62
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 211,
+            "n_container": 52
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 225,
+            "n_container": 56
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 243,
+            "n_container": 56
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 209,
+            "n_container": 64
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 245,
+            "n_container": 64
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 239,
+            "n_container": 56
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint5",
+            "portname": "Malacca Strait",
+            "n_total": 240,
+            "n_container": 63
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 220.57142857142858,
-        "container28": 59.464285714285715,
-        "change28": 0.1,
+        "latest": "2026-12-13",
+        "mean28": 220.67857142857142,
+        "container28": 58.67857142857143,
+        "change28": -1.5,
         "baseline": 226,
         "baseline_days": 337,
         "score": 2,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint5",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint5"
       },
       "weather": {
-        "peak_knots": 9.0,
+        "peak_knots": 5.9,
         "score": 0,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
+      "errors": [],
       "operational_score": 2,
       "coverage": 2
     },
@@ -11915,18 +12015,18 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 11.4,
+        "peak_knots": 11.8,
         "score": 0,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11937,18 +12037,18 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 19.2,
-        "score": 12,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "peak_knots": 11.9,
+        "score": 0,
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11959,27 +12059,6 @@
       "longitude": -5.7,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint8",
-            "portname": "Gibraltar Strait",
-            "n_total": 141,
-            "n_container": 34
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint8",
-            "portname": "Gibraltar Strait",
-            "n_total": 136,
-            "n_container": 32
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint8",
-            "portname": "Gibraltar Strait",
-            "n_total": 133,
-            "n_container": 32
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint8",
@@ -14891,37 +14970,83 @@
             "portname": "Gibraltar Strait",
             "n_total": 164,
             "n_container": 39
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 139,
+            "n_container": 31
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 132,
+            "n_container": 33
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 128,
+            "n_container": 35
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 150,
+            "n_container": 25
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 111,
+            "n_container": 25
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 133,
+            "n_container": 32
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint8",
+            "portname": "Gibraltar Strait",
+            "n_total": 142,
+            "n_container": 38
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 130,
-        "container28": 32.25,
-        "change28": 2.3,
-        "baseline": 133,
+        "latest": "2026-12-13",
+        "mean28": 132.46428571428572,
+        "container28": 32.857142857142854,
+        "change28": 4.4,
+        "baseline": 132,
         "baseline_days": 337,
-        "score": 2,
+        "score": 0,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint8",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint8"
       },
       "weather": {
-        "peak_knots": 15.4,
-        "score": 1,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "peak_knots": 10.6,
+        "score": 0,
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
-      "operational_score": 2,
+      "errors": [],
+      "operational_score": 0,
       "coverage": 2
     },
     "dover": {
@@ -14930,27 +15055,6 @@
       "longitude": 1.6,
       "traffic": {
         "rows": [
-          {
-            "date": "2025-10-14",
-            "portid": "chokepoint9",
-            "portname": "Dover Strait",
-            "n_total": 167,
-            "n_container": 23
-          },
-          {
-            "date": "2025-10-15",
-            "portid": "chokepoint9",
-            "portname": "Dover Strait",
-            "n_total": 161,
-            "n_container": 28
-          },
-          {
-            "date": "2025-10-16",
-            "portid": "chokepoint9",
-            "portname": "Dover Strait",
-            "n_total": 182,
-            "n_container": 38
-          },
           {
             "date": "2025-10-17",
             "portid": "chokepoint9",
@@ -17862,41 +17966,85 @@
             "portname": "Dover Strait",
             "n_total": 189,
             "n_container": 39
+          },
+          {
+            "date": "2026-12-07",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 156,
+            "n_container": 33
+          },
+          {
+            "date": "2026-12-08",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 153,
+            "n_container": 30
+          },
+          {
+            "date": "2026-12-09",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 176,
+            "n_container": 36
+          },
+          {
+            "date": "2026-12-10",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 154,
+            "n_container": 31
+          },
+          {
+            "date": "2026-12-11",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 170,
+            "n_container": 34
+          },
+          {
+            "date": "2026-12-12",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 188,
+            "n_container": 41
+          },
+          {
+            "date": "2026-12-13",
+            "portid": "chokepoint9",
+            "portname": "Dover Strait",
+            "n_total": 169,
+            "n_container": 43
           }
         ],
-        "latest": "2026-12-06",
-        "mean28": 164.35714285714286,
-        "container28": 36.25,
-        "change28": -1.2,
+        "latest": "2026-12-13",
+        "mean28": 166.25,
+        "container28": 35.57142857142857,
+        "change28": 2.4,
         "baseline": 165,
         "baseline_days": 337,
         "score": 0,
         "stale": false,
-        "days": 419,
+        "days": 423,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-13T20:05:45.539944+00:00",
-        "portid": "chokepoint9",
-        "retained": true
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
+        "portid": "chokepoint9"
       },
       "weather": {
-        "peak_knots": 21.8,
-        "score": 19,
-        "start": "2026-12-14T22:00:00+00:00",
-        "end": "2026-12-15T22:00:00+00:00",
-        "fetched_at": "2026-12-14T22:58:32.927139+00:00",
+        "peak_knots": 26.2,
+        "score": 32,
+        "start": "2026-12-16T01:00:00+00:00",
+        "end": "2026-12-17T01:00:00+00:00",
+        "fetched_at": "2026-12-16T01:23:20.880621+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
-      "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
-      ],
-      "operational_score": 19,
+      "errors": [],
+      "operational_score": 32,
       "coverage": 2
     }
   },
-  "errors": [
-    "PortWatch catalogue: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8961 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
-  ]
+  "errors": []
 }
