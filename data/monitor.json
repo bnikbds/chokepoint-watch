@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-18T11:28:24.878319+00:00",
+  "attempted_at": "2026-12-18T21:14:06.611791+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -2967,15 +2967,15 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint1"
       },
       "weather": {
-        "peak_knots": 6.2,
+        "peak_knots": 6.8,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -5949,15 +5949,15 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint2"
       },
       "weather": {
-        "peak_knots": 9.6,
+        "peak_knots": 10.6,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8931,15 +8931,15 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint4"
       },
       "weather": {
-        "peak_knots": 14.4,
+        "peak_knots": 14.1,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8955,11 +8955,11 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 8.1,
+        "peak_knots": 9.7,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11935,15 +11935,15 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint5"
       },
       "weather": {
-        "peak_knots": 7.4,
+        "peak_knots": 8.3,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11959,11 +11959,11 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 12.0,
+        "peak_knots": 9.6,
         "score": 0,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11981,11 +11981,11 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 20.3,
-        "score": 15,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "peak_knots": 19.6,
+        "score": 13,
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -14961,22 +14961,22 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint8"
       },
       "weather": {
-        "peak_knots": 22.3,
-        "score": 21,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "peak_knots": 24.3,
+        "score": 27,
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [],
-      "operational_score": 21,
+      "operational_score": 27,
       "coverage": 2
     },
     "dover": {
@@ -17943,22 +17943,22 @@
         "stale": false,
         "days": 421,
         "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "portid": "chokepoint9"
       },
       "weather": {
-        "peak_knots": 28.4,
-        "score": 38,
-        "start": "2026-12-18T11:00:00+00:00",
-        "end": "2026-12-19T11:00:00+00:00",
-        "fetched_at": "2026-12-18T11:28:24.878319+00:00",
+        "peak_knots": 33.6,
+        "score": 53,
+        "start": "2026-12-18T21:00:00+00:00",
+        "end": "2026-12-19T21:00:00+00:00",
+        "fetched_at": "2026-12-18T21:14:06.611791+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [],
-      "operational_score": 38,
+      "operational_score": 53,
       "coverage": 2
     }
   },
