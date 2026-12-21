@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-21T13:17:07.162535+00:00",
+  "attempted_at": "2026-12-21T23:40:48.291999+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -2958,11 +2958,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 5.3,
+        "peak_knots": 4.3,
         "score": 0,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -5929,11 +5929,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 11.3,
+        "peak_knots": 10.0,
         "score": 0,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8900,11 +8900,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 22.7,
+        "peak_knots": 22.6,
         "score": 22,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -8922,11 +8922,11 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 19.8,
-        "score": 14,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "peak_knots": 19.2,
+        "score": 12,
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11893,11 +11893,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 11.4,
+        "peak_knots": 8.5,
         "score": 0,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11915,11 +11915,11 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 9.4,
+        "peak_knots": 8.4,
         "score": 0,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -11937,11 +11937,11 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 23.3,
-        "score": 24,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "peak_knots": 21.0,
+        "score": 17,
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -14908,11 +14908,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 21.6,
-        "score": 19,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "peak_knots": 22.9,
+        "score": 23,
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -14921,7 +14921,7 @@
       "errors": [
         "Trafic : Catalogue PortWatch inaccessible"
       ],
-      "operational_score": 19,
+      "operational_score": 23,
       "coverage": 2
     },
     "dover": {
@@ -17879,11 +17879,11 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 23.9,
-        "score": 25,
-        "start": "2026-12-21T13:00:00+00:00",
-        "end": "2026-12-22T13:00:00+00:00",
-        "fetched_at": "2026-12-21T13:17:07.162535+00:00",
+        "peak_knots": 22.2,
+        "score": 21,
+        "start": "2026-12-21T23:00:00+00:00",
+        "end": "2026-12-22T23:00:00+00:00",
+        "fetched_at": "2026-12-21T23:40:48.291999+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
@@ -17892,11 +17892,11 @@
       "errors": [
         "Trafic : Catalogue PortWatch inaccessible"
       ],
-      "operational_score": 25,
+      "operational_score": 21,
       "coverage": 2
     }
   },
   "errors": [
-    "PortWatch catalogue: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6657 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+    "PortWatch catalogue: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9380 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
   ]
 }
