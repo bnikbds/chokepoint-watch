@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "attempted_at": "2026-12-29T01:10:42.476940+00:00",
+  "attempted_at": "2026-12-29T13:44:58.307571+00:00",
   "methodology": "risk-v1",
   "passages": {
     "suez": {
@@ -2958,18 +2958,18 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 9.0,
+        "peak_knots": 8.2,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
       "operational_score": 0,
       "coverage": 2
@@ -5931,16 +5931,16 @@
       "weather": {
         "peak_knots": 8.4,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
       "operational_score": 11,
       "coverage": 2
@@ -8900,20 +8900,20 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 21.9,
-        "score": 20,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "peak_knots": 20.9,
+        "score": 17,
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
-      "operational_score": 20,
+      "operational_score": 17,
       "coverage": 2
     },
     "aden": {
@@ -8922,18 +8922,18 @@
       "longitude": 49,
       "traffic": null,
       "weather": {
-        "peak_knots": 12.7,
+        "peak_knots": 12.1,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11893,18 +11893,18 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 5.7,
+        "peak_knots": 7.0,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
       "operational_score": 3,
       "coverage": 2
@@ -11915,18 +11915,18 @@
       "longitude": 103.9,
       "traffic": null,
       "weather": {
-        "peak_knots": 11.2,
+        "peak_knots": 10.2,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -11937,18 +11937,18 @@
       "longitude": 11.6,
       "traffic": null,
       "weather": {
-        "peak_knots": 13.7,
+        "peak_knots": 12.0,
         "score": 0,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : Pas de série distincte identifiée dans le catalogue PortWatch"
       ],
       "operational_score": null,
       "coverage": 1
@@ -14908,18 +14908,18 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 15.9,
-        "score": 3,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "peak_knots": 14.0,
+        "score": 0,
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
       "operational_score": 3,
       "coverage": 2
@@ -17879,24 +17879,22 @@
         "retained": true
       },
       "weather": {
-        "peak_knots": 26.8,
-        "score": 34,
-        "start": "2026-12-29T01:00:00+00:00",
-        "end": "2026-12-30T01:00:00+00:00",
-        "fetched_at": "2026-12-29T01:10:42.476940+00:00",
+        "peak_knots": 26.6,
+        "score": 33,
+        "start": "2026-12-29T13:00:00+00:00",
+        "end": "2026-12-30T13:00:00+00:00",
+        "fetched_at": "2026-12-29T13:44:58.307571+00:00",
         "source": "https://api.open-meteo.com/v1/forecast",
         "kind": "Prévision modélisée au point représentatif"
       },
       "security_score": null,
       "security_status": "Non évalué automatiquement : bulletin officiel à vérifier",
       "errors": [
-        "Trafic : Catalogue PortWatch inaccessible"
+        "Trafic : {'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
       ],
-      "operational_score": 34,
+      "operational_score": 33,
       "coverage": 2
     }
   },
-  "errors": [
-    "PortWatch catalogue: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (12355 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
-  ]
+  "errors": []
 }
